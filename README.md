@@ -1,4 +1,5 @@
 # Laboratório 6: Tokenizador BPE e WordPiece
+Pedro Augusto da Silva Figueiredo
 
 ## Descrição
 Implementação do algoritmo Byte Pair Encoding (BPE) do zero para otimização de vocabulário e teste prático com o tokenizador WordPiece.
